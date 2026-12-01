@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" width="700" height="540" role="img" aria-label="Çıkış noktaları"><title>Çıkış noktaları</title><style>
+.face{fill:none;stroke:#3b3f4a;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.line{fill:none;stroke:#3b3f4a;stroke-width:1.6;stroke-linecap:round}
+.thin{fill:none;stroke:#8a8f9c;stroke-width:1.2;stroke-linecap:round}
+.bone{fill:#efe6d6;stroke:#a89878;stroke-width:1.2}
+.soft{fill:#f3c3c0;stroke:#c97b77;stroke-width:1.3}
+.tongue{fill:#e89a9a;stroke:#b25d5d;stroke-width:1.5}
+.tooth{fill:#ffffff;stroke:#8a8f9c;stroke-width:1.3}
+.fold{fill:#d9534f;stroke:#a33b38;stroke-width:1}
+.tube{fill:#f6f1ea;stroke:none}
+.lbl{font:600 13px 'DejaVu Sans',Arial,sans-serif;fill:#2a2d35}
+.lead{stroke:#6b7280;stroke-width:.9;fill:none}
+.dot{fill:#2a2d35}
+.badge circle{fill:#1f5f8b}
+.badge text{font:700 12px 'DejaVu Sans',Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central}
+.pt{fill:#1f5f8b;stroke:#fff;stroke-width:1.5}
+.legend{font:12.5px 'DejaVu Sans',Arial,sans-serif;fill:#2a2d35}
+.place{fill:#1f5f8b;fill-opacity:0;stroke:none;transition:fill-opacity .2s}
+.place.on{fill-opacity:.9}
+.ring{fill:none;stroke:#1f5f8b;stroke-width:3;opacity:0}
+.place-g.on .ring{opacity:1}
+.place-g.on .place{fill-opacity:1}
+.air{fill:none;stroke:#2f9e6e;stroke-width:3;stroke-dasharray:6 6;opacity:0}
+.air.on{opacity:.9}
+</style>
+<g transform="translate(70,0)">
+<path class="tube" d="M268 396 L322 398 L322 530 L264 530 Z"/>
+<path class="line" d="M128 214 C126 196 134 170 152 156 C190 150 250 152 292 160 C318 166 336 182 340 196"/>
+<path class="soft" d="M178 172 C205 164 250 166 282 176 C252 182 205 182 178 172 Z" style="fill:#f7dcd9"/>
+<path class="soft" d="M170 190 C200 182 250 184 290 194 C252 200 202 200 170 190 Z" style="fill:#f7dcd9"/>
+<path class="line" d="M340 196 C346 230 348 270 348 320 C348 380 350 430 352 470 L354 530"/>
+<path class="bone" d="M146 306 C150 330 166 348 200 358 C228 366 258 372 280 380 L276 392 C248 386 214 378 186 370 C156 362 132 352 126 340 C124 326 130 312 146 306 Z"/>
+<path class="bone" d="M136 212 C160 208 210 206 266 210 L266 222 C240 219 210 218 190 225 C178 230 170 238 163 244 C158 246 155 243 154 240 C148 228 142 220 136 212 Z"/>
+<path class="soft" d="M266 210 C290 212 312 224 322 244 C328 258 322 272 314 274 C306 268 300 256 290 244 C282 234 274 226 266 222 Z"/>
+<path class="tooth" d="M141 243 C145 238 156 236 160 240 L155 270 C154 277 146 278 145 272 Z"/>
+<path class="tooth" d="M144 306 C148 309 158 308 161 303 L155 283 C153 278 147 278 146 283 Z"/>
+<path class="tongue" d="M160 291 C164 280 176 272 192 266 C220 256 256 252 286 262 C306 270 314 292 312 320 C310 344 302 360 292 372 L280 380 C250 372 200 352 172 334 C162 325 156 309 160 291 Z"/>
+<path class="soft" d="M292 372 C298 358 306 350 316 345 C318 362 310 380 300 394 C297 386 294 380 292 372 Z"/>
+<path class="line" d="M268 396 C264 420 262 446 262 470"/>
+<path class="line" d="M322 398 C322 420 322 446 322 470"/>
+<path class="fold" d="M263 434 L288 441 L263 448 Z"/>
+<path class="fold" d="M321 434 L297 441 L321 448 Z"/>
+<path class="line" d="M262 470 L264 530 M322 470 L320 530"/>
+<path class="thin" d="M265 480 Q292 486 320 480"/>
+<path class="thin" d="M265 494 Q292 500 320 494"/>
+<path class="thin" d="M265 508 Q292 514 320 508"/>
+<path class="thin" d="M265 522 Q292 528 320 522"/>
+<path class="thin" d="M326 452 C328 480 330 505 330 530 M346 452 C346 480 348 505 348 530"/>
+<path class="line" d="M112 271 C122 268 132 266 140 266"/>
+<path class="line" d="M112 274 C120 278 128 281 136 283"/>
+<path class="face" d="M150 112 C140 140 115 175 98 198 C94 204 100 212 112 212 L128 214 C124 228 120 240 116 252 C104 256 102 266 112 271 M112 274 C100 278 102 292 118 296 C126 302 126 310 118 318 C108 332 112 350 130 356 C160 366 195 368 215 372 C228 378 236 392 236 410 C236 422 232 428 238 436 C244 446 246 456 246 470 L248 530"/>
+</g>
+<path class="lead" d="M179 272.5 L30 250"/>
+<circle class="pt" cx="179" cy="272.5" r="5"/>
+<g class="badge"><circle cx="30" cy="250" r="11"/><text x="30" y="250">1</text></g>
+<path class="lead" d="M204 278 L30 300"/>
+<circle class="pt" cx="204" cy="278" r="5"/>
+<g class="badge"><circle cx="30" cy="300" r="11"/><text x="30" y="300">2</text></g>
+<path class="lead" d="M220 276 L205 40"/>
+<circle class="pt" cx="220" cy="276" r="5"/>
+<g class="badge"><circle cx="205" cy="40" r="11"/><text x="205" y="40">3</text></g>
+<path class="lead" d="M236 244 L240 40"/>
+<circle class="pt" cx="236" cy="244" r="5"/>
+<g class="badge"><circle cx="240" cy="40" r="11"/><text x="240" y="40">4</text></g>
+<path class="lead" d="M254 233 L275 40"/>
+<circle class="pt" cx="254" cy="233" r="5"/>
+<g class="badge"><circle cx="275" cy="40" r="11"/><text x="275" y="40">5</text></g>
+<path class="lead" d="M298 221 L310 40"/>
+<circle class="pt" cx="298" cy="221" r="5"/>
+<g class="badge"><circle cx="310" cy="40" r="11"/><text x="310" y="40">6</text></g>
+<path class="lead" d="M356 236 L345 40"/>
+<circle class="pt" cx="356" cy="236" r="5"/>
+<g class="badge"><circle cx="345" cy="40" r="11"/><text x="345" y="40">7</text></g>
+<path class="lead" d="M362.5 441 L450 441"/>
+<circle class="pt" cx="362.5" cy="441" r="5"/>
+<g class="badge"><circle cx="450" cy="441" r="11"/><text x="450" y="441">8</text></g>
+<g>
+<g class="badge"><circle cx="452" cy="136" r="9"/><text x="452" y="136">1</text></g>
+<text class="legend" x="468" y="140">İki dudak · p b m w</text>
+<g class="badge"><circle cx="452" cy="162" r="9"/><text x="452" y="162">2</text></g>
+<text class="legend" x="468" y="166">Dudak-diş · f v</text>
+<g class="badge"><circle cx="452" cy="188" r="9"/><text x="452" y="188">3</text></g>
+<text class="legend" x="468" y="192">Dişler arası · θ ð</text>
+<g class="badge"><circle cx="452" cy="214" r="9"/><text x="452" y="214">4</text></g>
+<text class="legend" x="468" y="218">Diş eti · t d n s z l</text>
+<g class="badge"><circle cx="452" cy="240" r="9"/><text x="452" y="240">5</text></g>
+<text class="legend" x="468" y="244">Diş eti arkası · ʃ ʒ tʃ dʒ r</text>
+<g class="badge"><circle cx="452" cy="266" r="9"/><text x="452" y="266">6</text></g>
+<text class="legend" x="468" y="270">Sert damak · j</text>
+<g class="badge"><circle cx="452" cy="292" r="9"/><text x="452" y="292">7</text></g>
+<text class="legend" x="468" y="296">Yumuşak damak · k g ŋ (w)</text>
+<g class="badge"><circle cx="452" cy="318" r="9"/><text x="452" y="318">8</text></g>
+<text class="legend" x="468" y="322">Gırtlak · h</text>
+</g>
+</svg>

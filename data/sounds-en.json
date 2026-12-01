@@ -1,0 +1,2528 @@
+{
+ "lang": "en",
+ "title": "İngilizce Ses Haritası",
+ "places": {
+  "bilabial": "İki dudak",
+  "labiodental": "Alt dudak + üst dişler",
+  "interdental": "Dil ucu, dişlerin arasında",
+  "alveolar": "Dil ucu + diş eti",
+  "postalveolar": "Ön dil + diş eti arkası",
+  "palatal": "Dil ortası + sert damak",
+  "velar": "Dil kökü + yumuşak damak",
+  "glottal": "Gırtlak"
+ },
+ "groups": [
+  {
+   "id": "short",
+   "title": "Kısa ünlüler",
+   "members": [
+    "ɪ",
+    "e",
+    "æ",
+    "ʌ",
+    "ʊ",
+    "ə"
+   ]
+  },
+  {
+   "id": "long",
+   "title": "Uzun ünlüler",
+   "members": [
+    "iː",
+    "ɑː",
+    "ɔː",
+    "uː",
+    "ɜːr"
+   ]
+  },
+  {
+   "id": "diph",
+   "title": "Kayan ünlüler (diftonglar)",
+   "members": [
+    "eɪ",
+    "aɪ",
+    "ɔɪ",
+    "aʊ",
+    "oʊ"
+   ]
+  },
+  {
+   "id": "stops",
+   "title": "Patlamalılar",
+   "members": [
+    "p",
+    "b",
+    "t",
+    "d",
+    "k",
+    "g"
+   ]
+  },
+  {
+   "id": "fric",
+   "title": "Sürtünmeliler",
+   "members": [
+    "f",
+    "v",
+    "θ",
+    "ð",
+    "s",
+    "z",
+    "ʃ",
+    "ʒ",
+    "h"
+   ]
+  },
+  {
+   "id": "affr",
+   "title": "Yarı patlamalılar",
+   "members": [
+    "tʃ",
+    "dʒ"
+   ]
+  },
+  {
+   "id": "nasal",
+   "title": "Burun sesleri",
+   "members": [
+    "m",
+    "n",
+    "ŋ"
+   ]
+  },
+  {
+   "id": "approx",
+   "title": "Akıcılar ve kayanlar",
+   "members": [
+    "l",
+    "r",
+    "w",
+    "j"
+   ]
+  }
+ ],
+ "vowels": [
+  {
+   "id": "iː",
+   "ipa": "iː",
+   "keyword": "see",
+   "difficulty": 2,
+   "hint": "Uzun ve gergin bir 'ii'. Dudaklar gülümser.",
+   "how": "Dil önde ve yüksekte, dudaklar yana gerilir. Türkçe 'i'den biraz daha uzun ve gergindir.",
+   "spellings": "ee, ea, e, ie, ey",
+   "examples": [
+    [
+     "see",
+     "görmek"
+    ],
+    [
+     "eat",
+     "yemek"
+    ],
+    [
+     "green",
+     "yeşil"
+    ],
+    [
+     "people",
+     "insanlar"
+    ],
+    [
+     "key",
+     "anahtar"
+    ]
+   ],
+   "pairs": [
+    [
+     "sheep",
+     "ship"
+    ],
+    [
+     "leave",
+     "live"
+    ],
+    [
+     "eat",
+     "it"
+    ],
+    [
+     "seat",
+     "sit"
+    ],
+    [
+     "feel",
+     "fill"
+    ]
+   ],
+   "sentence": [
+    "We eat green beans and cheese.",
+    "Yeşil fasulye ve peynir yeriz."
+   ],
+   "mistake": "'sheep' (koyun) ile 'ship'i (gemi) aynı söylemek. Uzun 'iː'yi gerçekten uzatın."
+  },
+  {
+   "id": "ɪ",
+   "ipa": "ɪ",
+   "keyword": "sit",
+   "difficulty": 3,
+   "hint": "Kısa ve gevşek bir 'i'; Türkçe 'i' ile 'e' arasında.",
+   "how": "Dil 'iː'ye göre biraz daha aşağıda ve gevşek, dudaklar rahat. Kısa ve çabuk söylenir. Türkçe 'i' kadar gergin değildir.",
+   "spellings": "i, y, e (vurgusuz)",
+   "examples": [
+    [
+     "sit",
+     "oturmak"
+    ],
+    [
+     "big",
+     "büyük"
+    ],
+    [
+     "fish",
+     "balık"
+    ],
+    [
+     "live",
+     "yaşamak"
+    ],
+    [
+     "English",
+     "İngilizce"
+    ]
+   ],
+   "pairs": [
+    [
+     "ship",
+     "sheep"
+    ],
+    [
+     "it",
+     "eat"
+    ],
+    [
+     "fill",
+     "feel"
+    ],
+    [
+     "live",
+     "leave"
+    ],
+    [
+     "sit",
+     "seat"
+    ]
+   ],
+   "sentence": [
+    "This is a big fish.",
+    "Bu büyük bir balık."
+   ],
+   "mistake": "Türkçe gergin 'i'yi kullanmak ya da kelimeyi uzatmak: 'sit' → 'siit'."
+  },
+  {
+   "id": "e",
+   "ipa": "e",
+   "keyword": "bed",
+   "difficulty": 1,
+   "hint": "Türkçe 'e'ye çok yakın.",
+   "how": "Dil önde, çene orta açıklıkta. Türkçedeki 'e' ile hemen hemen aynıdır.",
+   "spellings": "e, ea, ai (said), a (any)",
+   "examples": [
+    [
+     "bed",
+     "yatak"
+    ],
+    [
+     "red",
+     "kırmızı"
+    ],
+    [
+     "ten",
+     "on"
+    ],
+    [
+     "friend",
+     "arkadaş"
+    ],
+    [
+     "said",
+     "dedi"
+    ]
+   ],
+   "pairs": [
+    [
+     "bed",
+     "bad"
+    ],
+    [
+     "men",
+     "man"
+    ],
+    [
+     "pen",
+     "pan"
+    ],
+    [
+     "send",
+     "sand"
+    ],
+    [
+     "said",
+     "sad"
+    ]
+   ],
+   "sentence": [
+    "My friend has ten red pens.",
+    "Arkadaşımın on kırmızı kalemi var."
+   ],
+   "mistake": "'said' ve 'friend' gibi kelimeleri yazıldığı gibi okumak: 'seyd', 'frayend'. Doğrusu: [sed], [frend]."
+  },
+  {
+   "id": "æ",
+   "ipa": "æ",
+   "keyword": "cat",
+   "difficulty": 3,
+   "hint": "'e' ile 'a' arası: çeneyi 'a' kadar açın, dili 'e'deki gibi önde tutun.",
+   "how": "Çene geniş açılır, dil önde ve aşağıda, dudaklar hafifçe yana gerilir. Türkçe 'e'den daha açık, 'a'dan daha öndedir.",
+   "spellings": "a (kapalı hecede)",
+   "examples": [
+    [
+     "cat",
+     "kedi"
+    ],
+    [
+     "man",
+     "adam"
+    ],
+    [
+     "apple",
+     "elma"
+    ],
+    [
+     "black",
+     "siyah"
+    ],
+    [
+     "happy",
+     "mutlu"
+    ]
+   ],
+   "pairs": [
+    [
+     "bad",
+     "bed"
+    ],
+    [
+     "man",
+     "men"
+    ],
+    [
+     "cap",
+     "cup"
+    ],
+    [
+     "hat",
+     "hut"
+    ],
+    [
+     "bag",
+     "bug"
+    ]
+   ],
+   "sentence": [
+    "That black cat is happy.",
+    "O siyah kedi mutlu."
+   ],
+   "mistake": "'man'ı 'men' gibi (e) ya da Türkçe düz 'a' ile söylemek. 'bad' (kötü) ile 'bed' (yatak) birbirine karışır."
+  },
+  {
+   "id": "ɑː",
+   "ipa": "ɑː",
+   "keyword": "father",
+   "difficulty": 2,
+   "hint": "Ağzın arkasından gelen derin, açık bir 'aa'.",
+   "how": "Çene en açık konumda, dil geride ve aşağıda, dudaklar gevşek. Türkçe 'a'dan daha derindir. Amerikan İngilizcesinde 'hot, stop, not' kelimelerindeki 'o' da bu sesle söylenir.",
+   "spellings": "a (father), ar (car), o (ABD: hot)",
+   "examples": [
+    [
+     "father",
+     "baba"
+    ],
+    [
+     "car",
+     "araba"
+    ],
+    [
+     "start",
+     "başlamak"
+    ],
+    [
+     "hot",
+     "sıcak (ABD)"
+    ],
+    [
+     "stop",
+     "durmak (ABD)"
+    ]
+   ],
+   "pairs": [
+    [
+     "hot",
+     "hat"
+    ],
+    [
+     "cart",
+     "cut"
+    ],
+    [
+     "heart",
+     "hut"
+    ],
+    [
+     "calm",
+     "come"
+    ],
+    [
+     "cop",
+     "cup"
+    ]
+   ],
+   "sentence": [
+    "My father parked the car.",
+    "Babam arabayı park etti."
+   ],
+   "mistake": "Kısa ve önde bir Türkçe 'a' söylemek. İngiliz İngilizcesinde 'hot, stop'taki ses farklıdır: kısa, yuvarlak bir 'o' [ɒ]."
+  },
+  {
+   "id": "ʌ",
+   "ipa": "ʌ",
+   "keyword": "cup",
+   "difficulty": 3,
+   "hint": "Kısa, gevşek bir 'a'; ağız az açık. Yazıda çoğunlukla 'u' ya da 'o' görünür!",
+   "how": "Çene yarı açık, dil ortada ve gevşek. Türkçe 'a'dan daha kısa ve daha kapalıdır. Hızlıca söylenir.",
+   "spellings": "u (cup, bus, sun), o (come, love, son, mother, money), ou (young, country)",
+   "examples": [
+    [
+     "cup",
+     "fincan"
+    ],
+    [
+     "bus",
+     "otobüs"
+    ],
+    [
+     "love",
+     "sevmek"
+    ],
+    [
+     "mother",
+     "anne"
+    ],
+    [
+     "money",
+     "para"
+    ]
+   ],
+   "pairs": [
+    [
+     "cup",
+     "cap"
+    ],
+    [
+     "cut",
+     "cat"
+    ],
+    [
+     "hut",
+     "hat"
+    ],
+    [
+     "bug",
+     "bag"
+    ],
+    [
+     "come",
+     "calm"
+    ]
+   ],
+   "sentence": [
+    "My mother loves the sun.",
+    "Annem güneşi sever."
+   ],
+   "mistake": "Yazıya bakarak 'u' ya da 'o' okumak: 'bus' → 'bus', 'love' → 'lov', 'come' → 'kom', 'money' → 'moni'. Doğrusu: [bʌs], [lʌv], [kʌm], [ˈmʌni]."
+  },
+  {
+   "id": "ɔː",
+   "ipa": "ɔː",
+   "keyword": "law",
+   "difficulty": 2,
+   "hint": "Uzun ve yuvarlak bir 'oo'; Türkçe 'o'dan daha açık.",
+   "how": "Dudaklar yuvarlak, dil geride, çene orta-açık. Amerikalıların bir bölümü bu sesi 'ɑː'ya yakın söyler; İngilizler belirgin biçimde yuvarlar.",
+   "spellings": "aw, au, al (all, walk), or (more, door), ough (thought)",
+   "examples": [
+    [
+     "all",
+     "hepsi"
+    ],
+    [
+     "talk",
+     "konuşmak"
+    ],
+    [
+     "walk",
+     "yürümek"
+    ],
+    [
+     "saw",
+     "gördü"
+    ],
+    [
+     "door",
+     "kapı"
+    ]
+   ],
+   "pairs": [
+    [
+     "walk",
+     "work"
+    ],
+    [
+     "caught",
+     "cot"
+    ],
+    [
+     "ward",
+     "word"
+    ],
+    [
+     "law",
+     "low"
+    ],
+    [
+     "saw",
+     "so"
+    ]
+   ],
+   "sentence": [
+    "I saw them walk and talk in the hall.",
+    "Onları koridorda yürüyüp konuşurken gördüm."
+   ],
+   "mistake": "'walk' ve 'talk' kelimelerinde 'l' okumak: 'valk', 'talk'. 'l' sessizdir: [wɔːk], [tɔːk]."
+  },
+  {
+   "id": "ʊ",
+   "ipa": "ʊ",
+   "keyword": "book",
+   "difficulty": 3,
+   "hint": "Kısa ve gevşek bir 'u'; dudaklar hafifçe yuvarlak.",
+   "how": "Dil geride, 'uː'ya göre daha aşağıda ve gevşek; dudaklar az yuvarlanır. Kısa söylenir.",
+   "spellings": "oo (book, good, look, foot), u (put, full, push), ou (could, would, should)",
+   "examples": [
+    [
+     "book",
+     "kitap"
+    ],
+    [
+     "good",
+     "iyi"
+    ],
+    [
+     "put",
+     "koymak"
+    ],
+    [
+     "could",
+     "-ebilirdi"
+    ],
+    [
+     "woman",
+     "kadın"
+    ]
+   ],
+   "pairs": [
+    [
+     "pull",
+     "pool"
+    ],
+    [
+     "full",
+     "fool"
+    ],
+    [
+     "look",
+     "Luke"
+    ],
+    [
+     "could",
+     "cooed"
+    ],
+    [
+     "foot",
+     "food"
+    ]
+   ],
+   "sentence": [
+    "Look at this good book.",
+    "Şu güzel kitaba bak."
+   ],
+   "mistake": "Uzun ve gergin 'uu' söylemek: 'book' → 'buuk'. 'could, would, should' kelimelerinde 'l' okumak: doğrusu [kʊd], [wʊd], [ʃʊd]."
+  },
+  {
+   "id": "uː",
+   "ipa": "uː",
+   "keyword": "food",
+   "difficulty": 2,
+   "hint": "Uzun, öne büzülmüş bir 'uu'.",
+   "how": "Dudaklar öne doğru büzülür, dil geride ve yüksekte. Türkçe 'u'dan daha uzundur.",
+   "spellings": "oo (food, moon, school), u_e (rule), ue (blue), ew (new), o (do, two)",
+   "examples": [
+    [
+     "food",
+     "yemek"
+    ],
+    [
+     "school",
+     "okul"
+    ],
+    [
+     "blue",
+     "mavi"
+    ],
+    [
+     "two",
+     "iki"
+    ],
+    [
+     "you",
+     "sen"
+    ]
+   ],
+   "pairs": [
+    [
+     "pool",
+     "pull"
+    ],
+    [
+     "fool",
+     "full"
+    ],
+    [
+     "Luke",
+     "look"
+    ],
+    [
+     "food",
+     "foot"
+    ],
+    [
+     "suit",
+     "soot"
+    ]
+   ],
+   "sentence": [
+    "Do you like blue food?",
+    "Mavi yemek sever misin?"
+   ],
+   "mistake": "Kısa söylemek; 'pool' (havuz) ile 'pull' (çekmek) karışır."
+  },
+  {
+   "id": "ɜːr",
+   "ipa": "ɜːr",
+   "keyword": "bird",
+   "difficulty": 3,
+   "hint": "'ö' der gibi başlayın ama dudakları yuvarlamayın; Amerikan İngilizcesinde dil ucu hafifçe geriye kıvrılır.",
+   "how": "Dil ortada, dudaklar düz ve gevşek. ABD'de ses 'r' rengindedir: dil ucu kalkar ve geriye kıvrılır ya da dil kökü toplanır. İngiliz İngilizcesinde 'r' söylenmez, yalnızca uzun ünlü kalır.",
+   "spellings": "ir (bird, first, girl), er (her, person), ur (turn, nurse), or + w (work, word, world), ear (learn, early)",
+   "examples": [
+    [
+     "bird",
+     "kuş"
+    ],
+    [
+     "girl",
+     "kız"
+    ],
+    [
+     "work",
+     "iş, çalışmak"
+    ],
+    [
+     "word",
+     "kelime"
+    ],
+    [
+     "learn",
+     "öğrenmek"
+    ]
+   ],
+   "pairs": [
+    [
+     "work",
+     "walk"
+    ],
+    [
+     "word",
+     "ward"
+    ],
+    [
+     "were",
+     "war"
+    ],
+    [
+     "firm",
+     "farm"
+    ],
+    [
+     "hurt",
+     "heart"
+    ]
+   ],
+   "sentence": [
+    "The first girl learned thirty words.",
+    "İlk kız otuz kelime öğrendi."
+   ],
+   "mistake": "Dudakları yuvarlayıp Türkçe 'ö' söylemek ('börd', 'vörk') ya da yazıya bakarak 'work'ü 'vork' okumak."
+  },
+  {
+   "id": "ə",
+   "ipa": "ə",
+   "keyword": "about",
+   "difficulty": 3,
+   "hint": "İngilizcenin en sık sesi: vurgusuz, çok kısa, gevşek bir 'ı'.",
+   "how": "Ağız ve dil tamamen gevşek, çene hafif aralık. Yalnızca vurgusuz hecelerde bulunur. Türkçe 'ı'ya benzer ama daha kısa ve daha gevşektir. Adı 'schwa'dır [ʃwɑː].",
+   "spellings": "Vurgusuz hecedeki herhangi bir ünlü: about, banana, problem, lemon, today",
+   "examples": [
+    [
+     "about",
+     "hakkında"
+    ],
+    [
+     "banana",
+     "muz"
+    ],
+    [
+     "camera",
+     "kamera"
+    ],
+    [
+     "today",
+     "bugün"
+    ],
+    [
+     "problem",
+     "sorun"
+    ]
+   ],
+   "pairs": [
+    [
+     "photograph [ˈfoʊtəgræf]",
+     "photography [fəˈtɑːgrəfi]"
+    ],
+    [
+     "can (zayıf) [kən]",
+     "can (güçlü) [kæn]"
+    ],
+    [
+     "to (zayıf) [tə]",
+     "two [tuː]"
+    ],
+    [
+     "for (zayıf) [fər]",
+     "four [fɔːr]"
+    ],
+    [
+     "of [əv]",
+     "off [ɔːf]"
+    ]
+   ],
+   "sentence": [
+    "A cup of coffee for Amanda, please.",
+    "Amanda için bir fincan kahve, lütfen."
+   ],
+   "mistake": "Her ünlüyü yazıldığı gibi, tam söylemek: 'banana' → 'ba-na-na'. Doğrusu: [bəˈnænə] — yalnızca vurgulu hece net, diğerleri 'ə'."
+  },
+  {
+   "id": "eɪ",
+   "ipa": "eɪ",
+   "keyword": "day",
+   "difficulty": 2,
+   "hint": "'ey': 'e'den başlayıp 'i'ye kayın.",
+   "how": "Ses tek bir 'e' değildir; 'e' konumundan 'ɪ'ya doğru kayar.",
+   "spellings": "a_e (name, make), ai (rain, wait), ay (day, say), ey (they), eigh (eight)",
+   "examples": [
+    [
+     "day",
+     "gün"
+    ],
+    [
+     "name",
+     "isim"
+    ],
+    [
+     "rain",
+     "yağmur"
+    ],
+    [
+     "eight",
+     "sekiz"
+    ],
+    [
+     "great",
+     "harika"
+    ]
+   ],
+   "pairs": [
+    [
+     "pain",
+     "pen"
+    ],
+    [
+     "gate",
+     "get"
+    ],
+    [
+     "wait",
+     "wet"
+    ],
+    [
+     "late",
+     "let"
+    ],
+    [
+     "sale",
+     "sell"
+    ]
+   ],
+   "sentence": [
+    "They wait for the train every day.",
+    "Her gün treni beklerler."
+   ],
+   "mistake": "Kaymayı yapmayıp tek bir 'e' söylemek: 'name' → 'nem', 'late' → 'let'."
+  },
+  {
+   "id": "aɪ",
+   "ipa": "aɪ",
+   "keyword": "my",
+   "difficulty": 1,
+   "hint": "'ay'.",
+   "how": "'a' konumundan 'ɪ'ya kayar. Türkçedeki 'ay' kelimesine çok benzer.",
+   "spellings": "i_e (time, five), y (my, why), igh (night), ie (pie), uy (buy)",
+   "examples": [
+    [
+     "my",
+     "benim"
+    ],
+    [
+     "time",
+     "zaman"
+    ],
+    [
+     "five",
+     "beş"
+    ],
+    [
+     "night",
+     "gece"
+    ],
+    [
+     "buy",
+     "satın almak"
+    ]
+   ],
+   "pairs": [
+    [
+     "time",
+     "Tim"
+    ],
+    [
+     "bite",
+     "bit"
+    ],
+    [
+     "fine",
+     "fin"
+    ],
+    [
+     "ride",
+     "rid"
+    ],
+    [
+     "like",
+     "lick"
+    ]
+   ],
+   "sentence": [
+    "I like to ride my bike at night.",
+    "Gece bisikletime binmeyi severim."
+   ],
+   "mistake": "Yazıya bakarak 'i' okumak: 'time' → 'tim', 'like' → 'lik'."
+  },
+  {
+   "id": "ɔɪ",
+   "ipa": "ɔɪ",
+   "keyword": "boy",
+   "difficulty": 1,
+   "hint": "'oy'.",
+   "how": "Yuvarlak 'ɔ'dan 'ɪ'ya kayar. Türkçedeki 'oy' kelimesine çok benzer.",
+   "spellings": "oy (boy, toy), oi (coin, noise)",
+   "examples": [
+    [
+     "boy",
+     "oğlan"
+    ],
+    [
+     "toy",
+     "oyuncak"
+    ],
+    [
+     "enjoy",
+     "keyif almak"
+    ],
+    [
+     "coin",
+     "madenî para"
+    ],
+    [
+     "noise",
+     "gürültü"
+    ]
+   ],
+   "pairs": [
+    [
+     "boy",
+     "buy"
+    ],
+    [
+     "toy",
+     "tie"
+    ],
+    [
+     "oil",
+     "isle"
+    ],
+    [
+     "coin",
+     "kine"
+    ],
+    [
+     "voice",
+     "vice"
+    ]
+   ],
+   "sentence": [
+    "The boy enjoys his noisy toy.",
+    "Çocuk gürültülü oyuncağından keyif alıyor."
+   ],
+   "mistake": "Genellikle sorun çıkmaz; 'oi' yazımını iki ayrı ünlü gibi okumayın: 'coin' → 'ko-in' değil [kɔɪn]."
+  },
+  {
+   "id": "aʊ",
+   "ipa": "aʊ",
+   "keyword": "now",
+   "difficulty": 2,
+   "hint": "'au': 'a'dan başlayıp dudakları 'u'ya doğru yuvarlayın. 'av' değil!",
+   "how": "Açık 'a'dan yuvarlak 'ʊ'ya kayar. Sonda dudaklar yuvarlanır ama alt dudak dişe değmez.",
+   "spellings": "ow (now, how, town), ou (house, out, mouth)",
+   "examples": [
+    [
+     "now",
+     "şimdi"
+    ],
+    [
+     "house",
+     "ev"
+    ],
+    [
+     "how",
+     "nasıl"
+    ],
+    [
+     "town",
+     "kasaba"
+    ],
+    [
+     "mouth",
+     "ağız"
+    ]
+   ],
+   "pairs": [
+    [
+     "now",
+     "no"
+    ],
+    [
+     "town",
+     "tone"
+    ],
+    [
+     "loud",
+     "load"
+    ],
+    [
+     "found",
+     "phoned"
+    ],
+    [
+     "shout",
+     "shoot"
+    ]
+   ],
+   "sentence": [
+    "How about a house in town?",
+    "Kasabada bir eve ne dersin?"
+   ],
+   "mistake": "Sondaki 'ʊ'yu 'v' yapmak: 'now' → 'nav', 'town' → 'tavn'."
+  },
+  {
+   "id": "oʊ",
+   "ipa": "oʊ",
+   "keyword": "go",
+   "difficulty": 3,
+   "hint": "'ou': 'o'dan başlayıp 'u'ya kayın. Düz bir 'o' değil!",
+   "how": "Yuvarlak 'o'dan daha dar 'ʊ'ya doğru kayar; dudaklar sonda biraz daha büzülür. İngiliz İngilizcesinde [əʊ] diye, 'ı'ya yakın bir sesle başlar.",
+   "spellings": "o (go, no), o_e (home, phone), oa (boat, coat), ow (know, show)",
+   "examples": [
+    [
+     "go",
+     "gitmek"
+    ],
+    [
+     "no",
+     "hayır"
+    ],
+    [
+     "home",
+     "ev"
+    ],
+    [
+     "phone",
+     "telefon"
+    ],
+    [
+     "know",
+     "bilmek"
+    ]
+   ],
+   "pairs": [
+    [
+     "coat",
+     "caught"
+    ],
+    [
+     "note",
+     "not"
+    ],
+    [
+     "won't",
+     "want"
+    ],
+    [
+     "coast",
+     "cost"
+    ],
+    [
+     "low",
+     "law"
+    ]
+   ],
+   "sentence": [
+    "I know you don't want to go home alone.",
+    "Eve tek başına gitmek istemediğini biliyorum."
+   ],
+   "mistake": "Türkçe düz 'o' söylemek: 'go' → 'go', 'home' → 'hom', 'phone' → 'fon'. Doğrusu: [goʊ], [hoʊm], [foʊn]. 'won't' (istemeyecek) ile 'want' (istemek) bu yüzden karışır."
+  }
+ ],
+ "consonants": [
+  {
+   "id": "p",
+   "ipa": "p",
+   "keyword": "pen",
+   "place": [
+    "bilabial"
+   ],
+   "manner": "Patlamalı",
+   "voiced": false,
+   "difficulty": 2,
+   "hint": "Vurgulu hece başında güçlü bir hava patlamasıyla: [pʰ].",
+   "how": "İki dudak kapanır ve açılır. Vurgulu hecenin başında 'p'den sonra belirgin bir hava çıkışı (aspirasyon) olur; dudaklarınızın önündeki kâğıt kıpırdamalıdır. 's'den sonra (spin, speak) bu hava çıkışı olmaz.",
+   "examples": [
+    [
+     "pen",
+     "kalem"
+    ],
+    [
+     "paper",
+     "kâğıt"
+    ],
+    [
+     "happy",
+     "mutlu"
+    ],
+    [
+     "stop",
+     "durmak"
+    ],
+    [
+     "people",
+     "insanlar"
+    ]
+   ],
+   "pairs": [
+    [
+     "pin",
+     "bin"
+    ],
+    [
+     "pea",
+     "bee"
+    ],
+    [
+     "pack",
+     "back"
+    ],
+    [
+     "cap",
+     "cab"
+    ],
+    [
+     "rope",
+     "robe"
+    ]
+   ],
+   "sentence": [
+    "Put the paper in the pink pocket.",
+    "Kâğıdı pembe cebe koy."
+   ],
+   "mistake": "Hava patlamasını yapmamak; bu durumda 'pin' kelimesi ana dili İngilizce olanlara 'bin' gibi gelebilir."
+  },
+  {
+   "id": "b",
+   "ipa": "b",
+   "keyword": "bed",
+   "place": [
+    "bilabial"
+   ],
+   "manner": "Patlamalı",
+   "voiced": true,
+   "difficulty": 2,
+   "hint": "Türkçe 'b' gibi; ama kelime sonunda bile 'b' kalmalı.",
+   "how": "İki dudak kapanır, ses telleri titrer. Kelime sonunda da ötümlü kalır ve önündeki ünlü biraz uzar: 'cab' [kæːb].",
+   "examples": [
+    [
+     "bed",
+     "yatak"
+    ],
+    [
+     "baby",
+     "bebek"
+    ],
+    [
+     "job",
+     "iş"
+    ],
+    [
+     "club",
+     "kulüp"
+    ],
+    [
+     "about",
+     "hakkında"
+    ]
+   ],
+   "pairs": [
+    [
+     "cab",
+     "cap"
+    ],
+    [
+     "mob",
+     "mop"
+    ],
+    [
+     "robe",
+     "rope"
+    ],
+    [
+     "tab",
+     "tap"
+    ],
+    [
+     "lab",
+     "lap"
+    ]
+   ],
+   "sentence": [
+    "Bob got a job at the club.",
+    "Bob kulüpte bir iş buldu."
+   ],
+   "mistake": "Türkçedeki alışkanlıkla kelime sonundaki 'b'yi 'p'ye çevirmek: 'job' → 'cop', 'cab' → 'cap'."
+  },
+  {
+   "id": "t",
+   "ipa": "t",
+   "keyword": "ten",
+   "place": [
+    "alveolar"
+   ],
+   "manner": "Patlamalı",
+   "voiced": false,
+   "difficulty": 2,
+   "hint": "Dil ucu dişlere değil, diş etine dokunur; vurgulu hecede hava patlamasıyla: [tʰ].",
+   "how": "Türkçe 't' dişlerin arkasında oluşur; İngilizce 't' biraz daha geride, diş etinde oluşur. Vurgulu hece başında hava çıkışı vardır. Amerikan İngilizcesinde iki ünlü arasında yumuşak, 'd'ye benzer hızlı bir vuruşa döner: 'water' [ˈwɑːɾər], 'better' [ˈbeɾər].",
+   "examples": [
+    [
+     "ten",
+     "on"
+    ],
+    [
+     "time",
+     "zaman"
+    ],
+    [
+     "water",
+     "su"
+    ],
+    [
+     "city",
+     "şehir"
+    ],
+    [
+     "hot",
+     "sıcak"
+    ]
+   ],
+   "pairs": [
+    [
+     "ten",
+     "den"
+    ],
+    [
+     "tie",
+     "die"
+    ],
+    [
+     "town",
+     "down"
+    ],
+    [
+     "bat",
+     "bad"
+    ],
+    [
+     "seat",
+     "seed"
+    ]
+   ],
+   "sentence": [
+    "Tom wants a little water.",
+    "Tom biraz su istiyor."
+   ],
+   "mistake": "Dil ucunu dişlere yaslamak (ses Türkçe gibi çıkar) ve hava patlamasını yapmamak."
+  },
+  {
+   "id": "d",
+   "ipa": "d",
+   "keyword": "dog",
+   "place": [
+    "alveolar"
+   ],
+   "manner": "Patlamalı",
+   "voiced": true,
+   "difficulty": 2,
+   "hint": "Diş etinde oluşan 'd'; kelime sonunda bile 'd' kalmalı.",
+   "how": "'t' ile aynı yerde, ses telleri titreyerek. Kelime sonunda ötümlü kalır ve önündeki ünlü biraz uzar: 'bad' [bæːd] ile 'bat' [bæt] farkı buradadır.",
+   "examples": [
+    [
+     "dog",
+     "köpek"
+    ],
+    [
+     "day",
+     "gün"
+    ],
+    [
+     "good",
+     "iyi"
+    ],
+    [
+     "bad",
+     "kötü"
+    ],
+    [
+     "need",
+     "ihtiyaç duymak"
+    ]
+   ],
+   "pairs": [
+    [
+     "bad",
+     "bat"
+    ],
+    [
+     "seed",
+     "seat"
+    ],
+    [
+     "ride",
+     "write"
+    ],
+    [
+     "card",
+     "cart"
+    ],
+    [
+     "food",
+     "foot"
+    ]
+   ],
+   "sentence": [
+    "The dog had a bad day.",
+    "Köpeğin kötü bir günü oldu."
+   ],
+   "mistake": "Kelime sonundaki 'd'yi 't'ye çevirmek: 'bad' → 'bet', 'good' → 'gut'. Bu, anlamı değiştirir."
+  },
+  {
+   "id": "k",
+   "ipa": "k",
+   "keyword": "cat",
+   "place": [
+    "velar"
+   ],
+   "manner": "Patlamalı",
+   "voiced": false,
+   "difficulty": 1,
+   "hint": "Türkçe 'k' gibi; vurgulu hecede hava patlamasıyla: [kʰ].",
+   "how": "Dil kökü yumuşak damağa dayanır. Vurgulu hecenin başında hava çıkışı vardır. 'kn' ile başlayan kelimelerde 'k' okunmaz: know, knife, knee.",
+   "examples": [
+    [
+     "cat",
+     "kedi"
+    ],
+    [
+     "key",
+     "anahtar"
+    ],
+    [
+     "school",
+     "okul"
+    ],
+    [
+     "back",
+     "arka"
+    ],
+    [
+     "quick",
+     "hızlı"
+    ]
+   ],
+   "pairs": [
+    [
+     "coat",
+     "goat"
+    ],
+    [
+     "back",
+     "bag"
+    ],
+    [
+     "cold",
+     "gold"
+    ],
+    [
+     "pick",
+     "pig"
+    ],
+    [
+     "duck",
+     "dug"
+    ]
+   ],
+   "sentence": [
+    "Kate keeps the key in her black bag.",
+    "Kate anahtarı siyah çantasında saklar."
+   ],
+   "mistake": "Sessiz 'k'yi okumak: 'know' → 'knov', 'knife' → 'knayf'. Doğrusu: [noʊ], [naɪf]."
+  },
+  {
+   "id": "g",
+   "ipa": "g",
+   "keyword": "go",
+   "place": [
+    "velar"
+   ],
+   "manner": "Patlamalı",
+   "voiced": true,
+   "difficulty": 2,
+   "hint": "Türkçe kalın 'g' gibi; kelime sonunda bile 'g' kalmalı.",
+   "how": "'k' ile aynı yerde, ses telleri titreyerek. Kelime sonunda ötümlü kalır: 'bag' [bæːg].",
+   "examples": [
+    [
+     "go",
+     "gitmek"
+    ],
+    [
+     "girl",
+     "kız"
+    ],
+    [
+     "big",
+     "büyük"
+    ],
+    [
+     "dog",
+     "köpek"
+    ],
+    [
+     "again",
+     "tekrar"
+    ]
+   ],
+   "pairs": [
+    [
+     "bag",
+     "back"
+    ],
+    [
+     "pig",
+     "pick"
+    ],
+    [
+     "dog",
+     "dock"
+    ],
+    [
+     "log",
+     "lock"
+    ],
+    [
+     "gold",
+     "cold"
+    ]
+   ],
+   "sentence": [
+    "The big dog dug in the garden again.",
+    "Büyük köpek yine bahçeyi kazdı."
+   ],
+   "mistake": "Kelime sonunda 'k'ye çevirmek: 'bag' → 'bek', 'dog' → 'dok'."
+  },
+  {
+   "id": "f",
+   "ipa": "f",
+   "keyword": "fish",
+   "place": [
+    "labiodental"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": false,
+   "difficulty": 1,
+   "hint": "Türkçe 'f' gibi.",
+   "how": "Alt dudak üst dişlere değer. 'ph' ve bazen 'gh' yazımı da 'f' okunur: phone, photo, laugh, enough.",
+   "examples": [
+    [
+     "fish",
+     "balık"
+    ],
+    [
+     "five",
+     "beş"
+    ],
+    [
+     "phone",
+     "telefon"
+    ],
+    [
+     "coffee",
+     "kahve"
+    ],
+    [
+     "laugh",
+     "gülmek"
+    ]
+   ],
+   "pairs": [
+    [
+     "fan",
+     "van"
+    ],
+    [
+     "fine",
+     "vine"
+    ],
+    [
+     "safe",
+     "save"
+    ],
+    [
+     "leaf",
+     "leave"
+    ],
+    [
+     "few",
+     "view"
+    ]
+   ],
+   "sentence": [
+    "Fred found five fish for the family.",
+    "Fred aile için beş balık buldu."
+   ],
+   "mistake": "'th' sesi yerine 'f' kullanmak ('three' → 'free'). 'th' için dil dişlerin arasına girmelidir."
+  },
+  {
+   "id": "v",
+   "ipa": "v",
+   "keyword": "very",
+   "place": [
+    "labiodental"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": true,
+   "difficulty": 3,
+   "hint": "Alt dudak üst dişlere mutlaka değmeli. 'w' ile karıştırmayın!",
+   "how": "'f' ile aynı yerde, ses telleri titreyerek. İngilizcede 'v' ile 'w' anlam ayıran iki ayrı sestir. 'v'de alt dudak dişe değer; 'w'de hiçbir şey dişe değmez.",
+   "examples": [
+    [
+     "very",
+     "çok"
+    ],
+    [
+     "voice",
+     "ses"
+    ],
+    [
+     "seven",
+     "yedi"
+    ],
+    [
+     "love",
+     "sevmek"
+    ],
+    [
+     "live",
+     "yaşamak"
+    ]
+   ],
+   "pairs": [
+    [
+     "vine",
+     "wine"
+    ],
+    [
+     "vest",
+     "west"
+    ],
+    [
+     "vet",
+     "wet"
+    ],
+    [
+     "vile",
+     "while"
+    ],
+    [
+     "veil",
+     "whale"
+    ]
+   ],
+   "sentence": [
+    "Vicky has a very lovely voice.",
+    "Vicky'nin çok güzel bir sesi var."
+   ],
+   "mistake": "'v' ile 'w'yi karıştırmak ya da kelime sonunda 'f' söylemek: 'love' → 'laf', 'have' → 'hef'."
+  },
+  {
+   "id": "θ",
+   "ipa": "θ",
+   "keyword": "think",
+   "place": [
+    "interdental"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": false,
+   "difficulty": 3,
+   "hint": "Dil ucunu üst ve alt dişlerin arasına koyup üfleyin. Ne 't' ne 's' ne de 'f'!",
+   "how": "Dil ucu dişlerin arasından hafifçe dışarı çıkar ya da üst dişlerin arkasına dokunur. Hava dil ile dişler arasından sürtünerek çıkar. Ses telleri titremez. Yazıda 'th' ile gösterilir.",
+   "examples": [
+    [
+     "think",
+     "düşünmek"
+    ],
+    [
+     "three",
+     "üç"
+    ],
+    [
+     "thank",
+     "teşekkür etmek"
+    ],
+    [
+     "birthday",
+     "doğum günü"
+    ],
+    [
+     "mouth",
+     "ağız"
+    ]
+   ],
+   "pairs": [
+    [
+     "think",
+     "sink"
+    ],
+    [
+     "three",
+     "tree"
+    ],
+    [
+     "thank",
+     "tank"
+    ],
+    [
+     "thin",
+     "tin"
+    ],
+    [
+     "mouth",
+     "mouse"
+    ]
+   ],
+   "sentence": [
+    "Thank you for thinking of my thirtieth birthday.",
+    "Otuzuncu doğum günümü düşündüğün için teşekkürler."
+   ],
+   "mistake": "'think' → 'tink' ya da 'sink' (batmak); 'three' → 'tri' (ağaç: tree). Türk konuşucuların en sık hatasıdır. Dili mutlaka dişlerin arasına getirin."
+  },
+  {
+   "id": "ð",
+   "ipa": "ð",
+   "keyword": "this",
+   "place": [
+    "interdental"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": true,
+   "difficulty": 3,
+   "hint": "'θ' ile aynı yerde, ama ses telleri titrer. Ne 'd' ne 'z'!",
+   "how": "Dil ucu dişlerin arasında; hava geçerken ses telleri titrer. 'the, this, that, they, there, mother, father, with' gibi çok sık kullanılan kelimelerde bulunur.",
+   "examples": [
+    [
+     "this",
+     "bu"
+    ],
+    [
+     "the",
+     "belirli tanımlık"
+    ],
+    [
+     "mother",
+     "anne"
+    ],
+    [
+     "together",
+     "birlikte"
+    ],
+    [
+     "with",
+     "ile"
+    ]
+   ],
+   "pairs": [
+    [
+     "they",
+     "day"
+    ],
+    [
+     "then",
+     "den"
+    ],
+    [
+     "though",
+     "dough"
+    ],
+    [
+     "breathe",
+     "breeze"
+    ],
+    [
+     "there",
+     "dare"
+    ]
+   ],
+   "sentence": [
+    "This is the house where my mother and father live together.",
+    "Burası annemle babamın birlikte yaşadığı ev."
+   ],
+   "mistake": "'this' → 'dis', 'the' → 'de', 'mother' → 'mazır'. Dil dişlerin arasında, boğazda titreşim olmalı."
+  },
+  {
+   "id": "s",
+   "ipa": "s",
+   "keyword": "see",
+   "place": [
+    "alveolar"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": false,
+   "difficulty": 1,
+   "hint": "Türkçe 's' gibi.",
+   "how": "Dil ucu diş etine yakın, dişler aralık. İngilizcede 's' bazen 'z' okunur (is, was, his, dogs) ve bazen 'c' de 's' okunur (city, nice, place).",
+   "examples": [
+    [
+     "see",
+     "görmek"
+    ],
+    [
+     "sun",
+     "güneş"
+    ],
+    [
+     "city",
+     "şehir"
+    ],
+    [
+     "nice",
+     "güzel"
+    ],
+    [
+     "bus",
+     "otobüs"
+    ]
+   ],
+   "pairs": [
+    [
+     "sip",
+     "zip"
+    ],
+    [
+     "bus",
+     "buzz"
+    ],
+    [
+     "rice",
+     "rise"
+    ],
+    [
+     "price",
+     "prize"
+    ],
+    [
+     "place",
+     "plays"
+    ]
+   ],
+   "sentence": [
+    "Sam sees six nice places in the city.",
+    "Sam şehirde altı güzel yer görüyor."
+   ],
+   "mistake": "Kelime başında 's' + ünsüz kümesinden önce 'i' eklemek: 'school' → 'iskul', 'speak' → 'ispik', 'street' → 'sitrit'."
+  },
+  {
+   "id": "z",
+   "ipa": "z",
+   "keyword": "zoo",
+   "place": [
+    "alveolar"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": true,
+   "difficulty": 2,
+   "hint": "Türkçe 'z' gibi; yazıda çoğu zaman 's' olarak görünür!",
+   "how": "'s' ile aynı yerde, ses telleri titreyerek. 'is, was, his, has, because, music, easy' ve çoğul '-s' eklerinin çoğu 'z' okunur: dogs [dɒgz], plays [pleɪz].",
+   "examples": [
+    [
+     "zoo",
+     "hayvanat bahçesi"
+    ],
+    [
+     "is",
+     "-dır"
+    ],
+    [
+     "music",
+     "müzik"
+    ],
+    [
+     "easy",
+     "kolay"
+    ],
+    [
+     "because",
+     "çünkü"
+    ]
+   ],
+   "pairs": [
+    [
+     "zip",
+     "sip"
+    ],
+    [
+     "buzz",
+     "bus"
+    ],
+    [
+     "rise",
+     "rice"
+    ],
+    [
+     "prize",
+     "price"
+    ],
+    [
+     "eyes",
+     "ice"
+    ]
+   ],
+   "sentence": [
+    "His music is easy because he plays it with his eyes closed.",
+    "Müziği kolay, çünkü onu gözleri kapalı çalıyor."
+   ],
+   "mistake": "Yazıya bakıp 's' okumak: 'is' → 'is', 'music' → 'myusik'. Doğrusu: [ɪz], [ˈmjuːzɪk]."
+  },
+  {
+   "id": "ʃ",
+   "ipa": "ʃ",
+   "keyword": "she",
+   "place": [
+    "postalveolar"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": false,
+   "difficulty": 1,
+   "hint": "Türkçe 'ş'.",
+   "how": "Türkçe 'ş' ile aynıdır; dudaklar hafifçe öne yuvarlanır. Yazıda sh, ti (nation), ci (special), ss (mission) ile gösterilir.",
+   "examples": [
+    [
+     "she",
+     "o (kadın)"
+    ],
+    [
+     "shop",
+     "dükkân"
+    ],
+    [
+     "fish",
+     "balık"
+    ],
+    [
+     "nation",
+     "ulus"
+    ],
+    [
+     "special",
+     "özel"
+    ]
+   ],
+   "pairs": [
+    [
+     "she",
+     "see"
+    ],
+    [
+     "shoe",
+     "Sue"
+    ],
+    [
+     "ship",
+     "sip"
+    ],
+    [
+     "sheet",
+     "seat"
+    ],
+    [
+     "shell",
+     "sell"
+    ]
+   ],
+   "sentence": [
+    "She sells fish in a special shop.",
+    "O, özel bir dükkânda balık satar."
+   ],
+   "mistake": "'-tion' ekini yazıldığı gibi 'tiyon' ya da Türkçedeki gibi 'syon' okumak: 'nation' → 'nasyon'. Doğrusu: [ˈneɪʃən] ('neyşın')."
+  },
+  {
+   "id": "ʒ",
+   "ipa": "ʒ",
+   "keyword": "vision",
+   "place": [
+    "postalveolar"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": true,
+   "difficulty": 1,
+   "hint": "Türkçe 'j'.",
+   "how": "Türkçe 'j' ile aynıdır. Genellikle 'si' (vision, decision) ve 's' (usually, measure, pleasure) yazımlarında bulunur.",
+   "examples": [
+    [
+     "vision",
+     "görüş"
+    ],
+    [
+     "usually",
+     "genellikle"
+    ],
+    [
+     "measure",
+     "ölçmek"
+    ],
+    [
+     "pleasure",
+     "zevk"
+    ],
+    [
+     "decision",
+     "karar"
+    ]
+   ],
+   "pairs": [
+    [
+     "pleasure",
+     "pressure"
+    ],
+    [
+     "vision",
+     "mission"
+    ],
+    [
+     "confusion",
+     "Confucian"
+    ],
+    [
+     "usual",
+     "use"
+    ],
+    [
+     "measure",
+     "mesh"
+    ]
+   ],
+   "sentence": [
+    "It was a pleasure to measure the usual decision.",
+    "Olağan kararı ölçmek bir zevkti."
+   ],
+   "mistake": "'usually' kelimesini 'yuzuali' okumak. Doğrusu: [ˈjuːʒuəli]."
+  },
+  {
+   "id": "h",
+   "ipa": "h",
+   "keyword": "hat",
+   "place": [
+    "glottal"
+   ],
+   "manner": "Sürtünmeli",
+   "voiced": false,
+   "difficulty": 1,
+   "hint": "Türkçe 'h' gibi; ama bazı kelimelerde hiç okunmaz.",
+   "how": "Gırtlaktan hafif bir hava çıkışıdır. 'hour, honest, honor' kelimelerinde 'h' okunmaz. Vurgusuz 'he, his, her, have' kelimeleri hızlı konuşmada 'h'yi kaybedebilir.",
+   "examples": [
+    [
+     "hat",
+     "şapka"
+    ],
+    [
+     "house",
+     "ev"
+    ],
+    [
+     "hello",
+     "merhaba"
+    ],
+    [
+     "behind",
+     "arkasında"
+    ],
+    [
+     "hour",
+     "saat (h okunmaz)"
+    ]
+   ],
+   "pairs": [
+    [
+     "hat",
+     "at"
+    ],
+    [
+     "heat",
+     "eat"
+    ],
+    [
+     "hill",
+     "ill"
+    ],
+    [
+     "hear",
+     "ear"
+    ],
+    [
+     "hold",
+     "old"
+    ]
+   ],
+   "sentence": [
+    "Harry has a house on the hill.",
+    "Harry'nin tepede bir evi var."
+   ],
+   "mistake": "Sessiz 'h'yi okumak: 'hour' → 'haur'. Doğrusu: [aʊər]. 'an hour' denmesinin nedeni de budur."
+  },
+  {
+   "id": "tʃ",
+   "ipa": "tʃ",
+   "keyword": "chair",
+   "place": [
+    "postalveolar"
+   ],
+   "manner": "Yarı patlamalı",
+   "voiced": false,
+   "difficulty": 1,
+   "hint": "Türkçe 'ç'.",
+   "how": "Türkçe 'ç' ile aynıdır. Yazıda ch, tch, t(u) ile gösterilir: chair, watch, future, picture.",
+   "examples": [
+    [
+     "chair",
+     "sandalye"
+    ],
+    [
+     "teacher",
+     "öğretmen"
+    ],
+    [
+     "watch",
+     "izlemek"
+    ],
+    [
+     "kitchen",
+     "mutfak"
+    ],
+    [
+     "picture",
+     "resim"
+    ]
+   ],
+   "pairs": [
+    [
+     "chair",
+     "share"
+    ],
+    [
+     "watch",
+     "wash"
+    ],
+    [
+     "cheap",
+     "sheep"
+    ],
+    [
+     "chin",
+     "gin"
+    ],
+    [
+     "rich",
+     "ridge"
+    ]
+   ],
+   "sentence": [
+    "The teacher watched a picture in the kitchen.",
+    "Öğretmen mutfakta bir resme baktı."
+   ],
+   "mistake": "'picture' kelimesini 'pikçır' yerine 'piktür' okumak. Doğrusu: [ˈpɪktʃər]."
+  },
+  {
+   "id": "dʒ",
+   "ipa": "dʒ",
+   "keyword": "job",
+   "place": [
+    "postalveolar"
+   ],
+   "manner": "Yarı patlamalı",
+   "voiced": true,
+   "difficulty": 1,
+   "hint": "Türkçe 'c'. Yazıda çoğunlukla 'j' ya da 'g'!",
+   "how": "Türkçe 'c' ile aynıdır. Yazıda j, g (e/i/y öncesinde), dge ile gösterilir: job, giant, page, bridge.",
+   "examples": [
+    [
+     "job",
+     "iş"
+    ],
+    [
+     "just",
+     "sadece"
+    ],
+    [
+     "page",
+     "sayfa"
+    ],
+    [
+     "orange",
+     "portakal"
+    ],
+    [
+     "bridge",
+     "köprü"
+    ]
+   ],
+   "pairs": [
+    [
+     "jam",
+     "yam"
+    ],
+    [
+     "jet",
+     "yet"
+    ],
+    [
+     "joke",
+     "yolk"
+    ],
+    [
+     "gin",
+     "chin"
+    ],
+    [
+     "ridge",
+     "rich"
+    ]
+   ],
+   "sentence": [
+    "John just got a job near the bridge.",
+    "John köprünün yakınında yeni bir iş buldu."
+   ],
+   "mistake": "Yazıdaki 'j'yi Türkçe 'j' gibi okumak: 'job' → 'job'. Doğrusu: [dʒɒb] ('cob' gibi)."
+  },
+  {
+   "id": "m",
+   "ipa": "m",
+   "keyword": "man",
+   "place": [
+    "bilabial"
+   ],
+   "manner": "Genizsi (burun)",
+   "voiced": true,
+   "nasal": true,
+   "difficulty": 1,
+   "hint": "Türkçe 'm'.",
+   "how": "İki dudak kapanır, hava burundan çıkar. 'mb' ile biten kelimelerde 'b' okunmaz: climb, comb, bomb, thumb.",
+   "examples": [
+    [
+     "man",
+     "adam"
+    ],
+    [
+     "mother",
+     "anne"
+    ],
+    [
+     "summer",
+     "yaz"
+    ],
+    [
+     "home",
+     "ev"
+    ],
+    [
+     "climb",
+     "tırmanmak"
+    ]
+   ],
+   "pairs": [
+    [
+     "mail",
+     "nail"
+    ],
+    [
+     "meat",
+     "neat"
+    ],
+    [
+     "some",
+     "sun"
+    ],
+    [
+     "home",
+     "hone"
+    ],
+    [
+     "mice",
+     "nice"
+    ]
+   ],
+   "sentence": [
+    "My mother makes milk tea in the summer.",
+    "Annem yazın sütlü çay yapar."
+   ],
+   "mistake": "Sessiz 'b'yi okumak: 'climb' → 'klaymb'. Doğrusu: [klaɪm]."
+  },
+  {
+   "id": "n",
+   "ipa": "n",
+   "keyword": "no",
+   "place": [
+    "alveolar"
+   ],
+   "manner": "Genizsi (burun)",
+   "voiced": true,
+   "nasal": true,
+   "difficulty": 1,
+   "hint": "Türkçe 'n'; dil ucu diş etinde.",
+   "how": "Dil ucu diş etine dayanır, hava burundan çıkar.",
+   "examples": [
+    [
+     "no",
+     "hayır"
+    ],
+    [
+     "name",
+     "isim"
+    ],
+    [
+     "dinner",
+     "akşam yemeği"
+    ],
+    [
+     "sun",
+     "güneş"
+    ],
+    [
+     "ten",
+     "on"
+    ]
+   ],
+   "pairs": [
+    [
+     "sin",
+     "sing"
+    ],
+    [
+     "thin",
+     "thing"
+    ],
+    [
+     "ban",
+     "bang"
+    ],
+    [
+     "run",
+     "rung"
+    ],
+    [
+     "win",
+     "wing"
+    ]
+   ],
+   "sentence": [
+    "Nine new neighbors came for dinner.",
+    "Dokuz yeni komşu akşam yemeğine geldi."
+   ],
+   "mistake": "Genellikle sorun çıkmaz. 'n' ile 'ŋ'yi karıştırmamaya dikkat edin: 'sin' (günah) ile 'sing' (şarkı söylemek)."
+  },
+  {
+   "id": "ŋ",
+   "ipa": "ŋ",
+   "keyword": "sing",
+   "place": [
+    "velar"
+   ],
+   "manner": "Genizsi (burun)",
+   "voiced": true,
+   "nasal": true,
+   "difficulty": 3,
+   "hint": "'Ankara'daki 'n' sesi. Sonuna 'g' eklemeyin!",
+   "how": "Dil kökü yumuşak damağa dayanır, hava burundan çıkar. Türkçede yalnızca 'k' ve 'g' önünde duyulur (renk, Ankara). İngilizcede 'ng' yazımı çoğu zaman tek bir sestir: sing [sɪŋ], thing [θɪŋ], morning [ˈmɔːrnɪŋ].",
+   "examples": [
+    [
+     "sing",
+     "şarkı söylemek"
+    ],
+    [
+     "thing",
+     "şey"
+    ],
+    [
+     "long",
+     "uzun"
+    ],
+    [
+     "morning",
+     "sabah"
+    ],
+    [
+     "English",
+     "İngilizce [ˈɪŋglɪʃ]"
+    ]
+   ],
+   "pairs": [
+    [
+     "sing",
+     "sin"
+    ],
+    [
+     "thing",
+     "thin"
+    ],
+    [
+     "bang",
+     "ban"
+    ],
+    [
+     "rung",
+     "run"
+    ],
+    [
+     "wing",
+     "win"
+    ]
+   ],
+   "sentence": [
+    "I was singing a long song this morning.",
+    "Bu sabah uzun bir şarkı söylüyordum."
+   ],
+   "mistake": "Sona 'g' eklemek: 'sing' → 'sing-g', 'morning' → 'morning-g'; ya da 'n' söylemek: 'thing' → 'thin'."
+  },
+  {
+   "id": "l",
+   "ipa": "l · ɫ",
+   "keyword": "light / ball",
+   "place": [
+    "alveolar"
+   ],
+   "manner": "Akıcı (yan sesi)",
+   "voiced": true,
+   "difficulty": 2,
+   "hint": "Ünlüden önce ince 'l' (light), kelime sonunda ve ünsüzden önce kalın 'l' (ball, milk).",
+   "how": "Dil ucu diş etine dayanır. Kelime başında ve ünlüden önce Türkçedeki ince 'l'ye benzer. Kelime sonunda ve ünsüzden önce dil kökü kalkar ve 'kalın l' [ɫ] oluşur; Türkçedeki 'kol', 'bal' kelimelerindeki 'l'ye benzer, ama daha koyudur.",
+   "examples": [
+    [
+     "light",
+     "ışık"
+    ],
+    [
+     "love",
+     "sevmek"
+    ],
+    [
+     "ball",
+     "top"
+    ],
+    [
+     "milk",
+     "süt"
+    ],
+    [
+     "people",
+     "insanlar"
+    ]
+   ],
+   "pairs": [
+    [
+     "light",
+     "right"
+    ],
+    [
+     "long",
+     "wrong"
+    ],
+    [
+     "lead",
+     "read"
+    ],
+    [
+     "fly",
+     "fry"
+    ],
+    [
+     "glass",
+     "grass"
+    ]
+   ],
+   "sentence": [
+    "Lily will fill the tall glass with cold milk.",
+    "Lily uzun bardağı soğuk sütle dolduracak."
+   ],
+   "mistake": "Kelime sonundaki 'l'yi ince söylemek: 'feel', 'milk', 'people'. Kalın 'l' için dil kökünü kaldırın."
+  },
+  {
+   "id": "r",
+   "ipa": "r",
+   "keyword": "red",
+   "place": [
+    "postalveolar"
+   ],
+   "manner": "Akıcı (yaklaşık)",
+   "voiced": true,
+   "difficulty": 3,
+   "hint": "Dil ucu hiçbir yere değmez! Hafifçe geriye kıvrılır, dudaklar hafif yuvarlanır.",
+   "how": "Türkçe 'r', dil ucunun diş etine vurmasıyla oluşur. İngilizce 'r'de dil ucu kalkar ve geriye doğru kıvrılır ama **hiçbir yere değmez**; dudaklar hafifçe öne yuvarlanır. Amerikan İngilizcesinde ünlüden sonraki 'r' de söylenir (car, hard, water); İngiliz İngilizcesinde söylenmez.",
+   "examples": [
+    [
+     "red",
+     "kırmızı"
+    ],
+    [
+     "right",
+     "doğru"
+    ],
+    [
+     "very",
+     "çok"
+    ],
+    [
+     "car",
+     "araba"
+    ],
+    [
+     "three",
+     "üç"
+    ]
+   ],
+   "pairs": [
+    [
+     "right",
+     "light"
+    ],
+    [
+     "read",
+     "lead"
+    ],
+    [
+     "rock",
+     "lock"
+    ],
+    [
+     "fry",
+     "fly"
+    ],
+    [
+     "grass",
+     "glass"
+    ]
+   ],
+   "sentence": [
+    "Robert drove a red car around the river.",
+    "Robert nehrin çevresinde kırmızı bir araba sürdü."
+   ],
+   "mistake": "Türkçe vuruşlu ya da titrek 'r' kullanmak. İngilizce 'r'yi bulmak için 'errrr' deyip dil ucunu yavaşça geriye çekin; dil hiçbir yere dokunmasın."
+  },
+  {
+   "id": "w",
+   "ipa": "w",
+   "keyword": "we",
+   "place": [
+    "bilabial",
+    "velar"
+   ],
+   "manner": "Kayan",
+   "voiced": true,
+   "difficulty": 3,
+   "hint": "Dudakları 'u' gibi büzüp hızla açın. Alt dudak dişe değmez! 'v' değil.",
+   "how": "Dudaklar 'u' konumunda yuvarlanır, dil kökü yükselir; ses hemen ardından gelen ünlüye kayar. Türkçede bu ses yoktur; en yakını 'tavuk' kelimesinde dudakların birbirine yaklaşmasıdır.",
+   "examples": [
+    [
+     "we",
+     "biz"
+    ],
+    [
+     "water",
+     "su"
+    ],
+    [
+     "window",
+     "pencere"
+    ],
+    [
+     "one",
+     "bir [wʌn]"
+    ],
+    [
+     "quick",
+     "hızlı [kwɪk]"
+    ]
+   ],
+   "pairs": [
+    [
+     "wine",
+     "vine"
+    ],
+    [
+     "west",
+     "vest"
+    ],
+    [
+     "wet",
+     "vet"
+    ],
+    [
+     "while",
+     "vile"
+    ],
+    [
+     "worse",
+     "verse"
+    ]
+   ],
+   "sentence": [
+    "We want warm water, not wine.",
+    "Şarap değil, ılık su istiyoruz."
+   ],
+   "mistake": "'w'yi 'v' söylemek: 'we' → 'vi', 'water' → 'vatır', 'one' → 'van'. Aynaya bakın: alt dudak dişlerinize değiyorsa 'v' söylüyorsunuz."
+  },
+  {
+   "id": "j",
+   "ipa": "j",
+   "keyword": "yes",
+   "place": [
+    "palatal"
+   ],
+   "manner": "Kayan",
+   "voiced": true,
+   "difficulty": 1,
+   "hint": "Türkçe 'y'.",
+   "how": "Türkçe 'y' ile aynıdır. Bazı kelimelerde yazılmadığı hâlde 'u'dan önce duyulur: use [juːz], music [ˈmjuːzɪk], computer [kəmˈpjuːtər].",
+   "examples": [
+    [
+     "yes",
+     "evet"
+    ],
+    [
+     "you",
+     "sen"
+    ],
+    [
+     "year",
+     "yıl"
+    ],
+    [
+     "use",
+     "kullanmak"
+    ],
+    [
+     "music",
+     "müzik"
+    ]
+   ],
+   "pairs": [
+    [
+     "yet",
+     "jet"
+    ],
+    [
+     "yam",
+     "jam"
+    ],
+    [
+     "yolk",
+     "joke"
+    ],
+    [
+     "year",
+     "ear"
+    ],
+    [
+     "yell",
+     "jell"
+    ]
+   ],
+   "sentence": [
+    "Yes, you can use my computer this year.",
+    "Evet, bu yıl bilgisayarımı kullanabilirsin."
+   ],
+   "mistake": "Yazıdaki 'j'yi 'y' okumak ('jet' → 'yet') ya da 'u'dan önceki gizli 'y'yi atlamak: 'music' → 'muzik'."
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+  "lang": "tr",
+  "title": "Türkçe Ses Haritası",
+  "places": {
+    "bilabial": "İki dudak",
+    "labiodental": "Alt dudak + üst dişler",
+    "dental": "Dil ucu + üst ön dişlerin arkası",
+    "alveolar": "Dil ucu + diş eti",
+    "postalveolar": "Dil ucu-ön dil + diş eti arkası (ön damak)",
+    "palatal": "Dil ortası + sert damak",
+    "velar": "Dil kökü + yumuşak damak",
+    "glottal": "Gırtlak (ses telleri arası)"
+  },
+  "groups": [
+    {"id": "dudak", "title": "Dudak ünsüzleri", "members": ["b", "p", "m", "f", "v"]},
+    {"id": "dilucu", "title": "Dil ucu ünsüzleri", "members": ["t", "d", "n", "s", "z", "l", "r"]},
+    {"id": "ondamak", "title": "Ön damak ünsüzleri", "members": ["ç", "c", "ş", "j", "y"]},
+    {"id": "artdamak", "title": "Damak ve art damak ünsüzleri", "members": ["k", "g", "ğ"]},
+    {"id": "girtlak", "title": "Gırtlak ünsüzü", "members": ["h"]}
+  ],
+  "vowels": [
+    {
+      "id": "a", "symbol": "A a", "ipa": "a",
+      "features": "Kalın · düz · geniş",
+      "jaw": "Çene en açık konumda (iki parmak sığacak kadar).",
+      "lips": "Dudaklar gevşek ve düz.",
+      "tongue": "Dil ağzın tabanında, düz yatar; dil ucu alt dişlerin arkasına değer.",
+      "examples": ["ana", "araba", "kara", "masa", "kalabalık"],
+      "mistakes": "Çeneyi yeterince açmamak; 'a'yı kapalı ve sıkışık söylemek. Konuşma hızlandığında 'a'nın 'ı'ya kaymasına (\"anlıyorum\" yerine \"ınlıyorum\") dikkat edin.",
+      "drill": "ba · da · ka · la · ma · na · pa · ra · sa · ta"
+    },
+    {
+      "id": "e", "symbol": "E e", "ipa": "e (bazen æ)",
+      "features": "İnce · düz · geniş",
+      "jaw": "Çene 'a'dan biraz daha kapalı.",
+      "lips": "Dudaklar hafifçe yana gerilir.",
+      "tongue": "Dil öne gelir, ortası hafifçe kabarır; dil ucu alt dişlerin arkasında.",
+      "examples": ["ev", "gece", "dere", "kelebek", "memleket"],
+      "mistakes": "Bazı konuşucular l, m, n, r'den önce e'yi açarak 'â'ya yaklaştırır (\"gel\", \"sen\"). Özenli okumada e'yi aşırı açmayın.",
+      "drill": "be · de · ke · le · me · ne · pe · re · se · te"
+    },
+    {
+      "id": "ı", "symbol": "I ı", "ipa": "ɯ",
+      "features": "Kalın · düz · dar",
+      "jaw": "Çene az açık.",
+      "lips": "Dudaklar düz, gergin değil.",
+      "tongue": "Dil geride ve yukarıda; dil ucu aşağıda kalır.",
+      "examples": ["ılık", "kırmızı", "sıcak", "kapı", "altın"],
+      "mistakes": "Ünlüyü yutmak: \"kırmızı\" yerine \"krmızı\", \"bıçak\" yerine \"bçak\". Ya da 'ı'yı 'i'ye kaydırmak.",
+      "drill": "bı · dı · kı · lı · mı · nı · pı · rı · sı · tı"
+    },
+    {
+      "id": "i", "symbol": "İ i", "ipa": "i",
+      "features": "İnce · düz · dar",
+      "jaw": "Çene az açık.",
+      "lips": "Dudaklar yana gerilir, hafif gülümseme.",
+      "tongue": "Dil önde ve yüksekte; dil ortası sert damağa yaklaşır.",
+      "examples": ["iki", "bilgi", "elbise", "incir", "şiir"],
+      "mistakes": "Hızlı konuşmada 'i'yi düşürmek: \"biliyorum\" yerine \"bilyorum\".",
+      "drill": "bi · di · ki · li · mi · ni · pi · ri · si · ti"
+    },
+    {
+      "id": "o", "symbol": "O o", "ipa": "o",
+      "features": "Kalın · yuvarlak · geniş",
+      "jaw": "Çene orta açıklıkta.",
+      "lips": "Dudaklar yuvarlak ve hafifçe öne.",
+      "tongue": "Dil geride, orta yükseklikte.",
+      "examples": ["okul", "domates", "koyun", "sokak", "boncuk"],
+      "mistakes": "Dudakları yuvarlamadan söylemek; 'o'nun 'a'ya kayması.",
+      "drill": "bo · do · ko · lo · mo · no · po · ro · so · to"
+    },
+    {
+      "id": "ö", "symbol": "Ö ö", "ipa": "ø",
+      "features": "İnce · yuvarlak · geniş",
+      "jaw": "Çene orta açıklıkta.",
+      "lips": "Dudaklar 'o'daki gibi yuvarlak.",
+      "tongue": "Dil 'e'deki gibi önde.",
+      "examples": ["göz", "ördek", "köprü", "gönül", "özgür"],
+      "mistakes": "Dudakları yeterince yuvarlamamak; 'ö'nün 'e'ye kayması. İpucu: 'e' deyin ve dili kıpırdatmadan dudakları 'o' yapın.",
+      "drill": "bö · dö · kö · lö · mö · nö · pö · rö · sö · tö"
+    },
+    {
+      "id": "u", "symbol": "U u", "ipa": "u",
+      "features": "Kalın · yuvarlak · dar",
+      "jaw": "Çene az açık.",
+      "lips": "Dudaklar dar ve öne doğru büzülmüş.",
+      "tongue": "Dil geride ve yüksekte.",
+      "examples": ["uzun", "kurşun", "bulut", "duvar", "sorumlu"],
+      "mistakes": "Dudakları öne çıkarmamak; 'u'nun 'ı'ya kayması (\"yumurta\" yerine \"yımırta\").",
+      "drill": "bu · du · ku · lu · mu · nu · pu · ru · su · tu"
+    },
+    {
+      "id": "ü", "symbol": "Ü ü", "ipa": "y",
+      "features": "İnce · yuvarlak · dar",
+      "jaw": "Çene az açık.",
+      "lips": "Dudaklar 'u'daki gibi büzülmüş.",
+      "tongue": "Dil 'i'deki gibi önde ve yüksekte.",
+      "examples": ["üzüm", "gümüş", "düğün", "türkü", "süt"],
+      "mistakes": "'ü'yü 'i'ye kaydırmak. İpucu: 'i' deyin ve dili kıpırdatmadan dudakları 'u' gibi büzün.",
+      "drill": "bü · dü · kü · lü · mü · nü · pü · rü · sü · tü"
+    }
+  ],
+  "consonants": [
+    {
+      "id": "b", "symbol": "B b", "ipa": "b", "place": ["bilabial"], "manner": "Patlamalı", "voiced": true, "pair": "p",
+      "how": "İki dudak sıkıca kapanır, arkada biriken hava dudakları açarak çıkar; bu sırada ses telleri titrer.",
+      "examples": ["baba", "bahçe", "abla", "kebabı", "dolabı"],
+      "sentence": "Babam bahçedeki bodur badem ağacını budadı.",
+      "mistakes": "Dudakları gevşek kapatmak; 'b'nin patlamasını hissettirmemek. 'b' ile 'p'yi karıştırmamak için elinizi boğazınıza koyup titreşimi kontrol edin.",
+      "drill": "ba be bı bi bo bö bu bü · ab eb ıb ib ob öb ub üb"
+    },
+    {
+      "id": "p", "symbol": "P p", "ipa": "p", "place": ["bilabial"], "manner": "Patlamalı", "voiced": false, "pair": "b",
+      "how": "'b' ile aynı yerde oluşur ama ses telleri titremez. Dudakların önüne tuttuğunuz kâğıt hafifçe kıpırdamalıdır.",
+      "examples": ["para", "kapı", "pembe", "kitap", "top"],
+      "sentence": "Papağan pencerenin önündeki pembe perdeye pıtı pıtı tırmandı.",
+      "mistakes": "Kelime sonundaki 'p'yi yutmak: \"kitap\"ı \"kita\" gibi bitirmek.",
+      "drill": "pa pe pı pi po pö pu pü · ap ep ıp ip op öp up üp"
+    },
+    {
+      "id": "m", "symbol": "M m", "ipa": "m", "place": ["bilabial"], "manner": "Genizsi (burun)", "voiced": true, "nasal": true,
+      "how": "İki dudak kapanır, yumuşak damak aşağı iner ve hava burundan çıkar. Dudaklarda hafif bir karıncalanma hissedilir.",
+      "examples": ["masa", "elma", "kumru", "mum", "tamam"],
+      "sentence": "Mimar Mehmet, mavi mermerden muhteşem bir minare yaptı.",
+      "mistakes": "Dudakları tam kapatmamak; 'm'yi kısaltıp yutmak (\"tamam\" yerine \"tamâ\").",
+      "drill": "ma me mı mi mo mö mu mü · am em ım im om öm um üm"
+    },
+    {
+      "id": "f", "symbol": "F f", "ipa": "f", "place": ["labiodental"], "manner": "Sürtünmeli", "voiced": false, "pair": "v",
+      "how": "Alt dudak üst ön dişlerin ucuna hafifçe değer; hava bu dar aralıktan sürtünerek çıkar. Ses telleri titremez.",
+      "examples": ["fare", "fıstık", "kafes", "afiyet", "raf"],
+      "sentence": "Fırıncı Fikret, fırından fıstıklı, fındıklı francalalar çıkardı.",
+      "mistakes": "Alt dudağı dişe fazla bastırmak (ses sertleşir) ya da hiç değdirmemek (ses 'h'ye kayar).",
+      "drill": "fa fe fı fi fo fö fu fü · af ef ıf if of öf uf üf"
+    },
+    {
+      "id": "v", "symbol": "V v", "ipa": "v", "place": ["labiodental"], "manner": "Sürtünmeli", "voiced": true, "pair": "f",
+      "how": "'f' ile aynı yerde oluşur, ses telleri titrer. Yuvarlak ünlülerin yanında ve iki ünlü arasında dudaklar birbirine yaklaşabilir (\"tavuk\", \"havuç\"); bu doğaldır.",
+      "examples": ["var", "ev", "havuç", "tavuk", "vazo"],
+      "sentence": "Vali Vedat, vapurda vişneli vanilyalı dondurma yedi.",
+      "mistakes": "'v'yi İngilizcedeki 'w' gibi tamamen dudaktan söylemek ya da kelime sonunda 'f'ye çevirmek (\"ev\" yerine \"ef\").",
+      "drill": "va ve vı vi vo vö vu vü · av ev ıv iv ov öv uv üv"
+    },
+    {
+      "id": "t", "symbol": "T t", "ipa": "t̪", "place": ["dental"], "manner": "Patlamalı", "voiced": false, "pair": "d",
+      "how": "Dil ucu üst ön dişlerin arka yüzüne (diş eti sınırına) dayanır, hava bırakılırken hafif bir patlama olur. Türkçede 't' dişsildir; İngilizcedeki gibi diş etinin gerisinde oluşmaz.",
+      "examples": ["tat", "tahta", "ateş", "kutu", "sepet"],
+      "sentence": "Tatlıcı Tahsin, tepsideki tahin helvasını tek tek tarttı.",
+      "mistakes": "Dil ucunu dişler arasına sokmak (peltek 't'); kelime sonundaki 't'yi yutmak.",
+      "drill": "ta te tı ti to tö tu tü · at et ıt it ot öt ut üt"
+    },
+    {
+      "id": "d", "symbol": "D d", "ipa": "d̪", "place": ["dental"], "manner": "Patlamalı", "voiced": true, "pair": "t",
+      "how": "'t' ile aynı yerde oluşur, ses telleri titrer.",
+      "examples": ["dede", "dağ", "adam", "kadın", "derdi"],
+      "sentence": "Dedem dün dağdaki dut ağacından dolu dolu dut topladı.",
+      "mistakes": "'d'yi gevşek söyleyip 'r'ye ya da 'n'ye kaydırmak; hızlı konuşmada \"geldi\"yi \"gelli\" yapmak.",
+      "drill": "da de dı di do dö du dü · ad ed ıd id od öd ud üd"
+    },
+    {
+      "id": "n", "symbol": "N n", "ipa": "n", "place": ["dental"], "manner": "Genizsi (burun)", "voiced": true, "nasal": true,
+      "how": "Dil ucu üst ön dişlerin arkasına dayanır, hava burundan çıkar. 'k' ve 'g' öncesinde dil kökü kalkar ve ses [ŋ]'ye döner (\"Ankara\", \"renk\"); 'b' ve 'p' öncesinde 'm'ye yaklaşır (\"İstanbul\"). Bunlar doğal benzeşmelerdir, zorlamayın.",
+      "examples": ["ne", "ana", "renk", "kalın", "nine"],
+      "sentence": "Nine, nar ve nane kokulu ninnisini ninem gibi söyledi.",
+      "mistakes": "'n'yi burundan değil ağızdan söylemek (ses tıkanık çıkar); kelime sonunda yutmak (\"benim\" yerine \"bem\").",
+      "drill": "na ne nı ni no nö nu nü · an en ın in on ön un ün"
+    },
+    {
+      "id": "s", "symbol": "S s", "ipa": "s", "place": ["alveolar"], "manner": "Sürtünmeli", "voiced": false, "pair": "z",
+      "how": "Dişler birbirine yakın (1–2 mm aralık), dil ucu alt ön dişlerin arkasına ya da üst diş etine yakındır. Dilin ortasında oluşan ince kanaldan hava ıslık gibi çıkar. Ses telleri titremez.",
+      "examples": ["su", "ses", "masa", "seksen", "kes"],
+      "sentence": "Sesli sesli susmayı seven Selim, sessizce sessiz sinemaya sızdı.",
+      "mistakes": "Peltek 's': dil ucu dişlerin arasına girer ve ses İngilizcedeki 'th'ye benzer. Yanal 's': hava ağız köşelerinden kaçar ve 's' 'hışırtılı' çıkar.",
+      "drill": "sa se sı si so sö su sü · as es ıs is os ös us üs"
+    },
+    {
+      "id": "z", "symbol": "Z z", "ipa": "z", "place": ["alveolar"], "manner": "Sürtünmeli", "voiced": true, "pair": "s",
+      "how": "'s' ile aynı yerde oluşur, ses telleri titrer. Elinizi boğazınıza koyup 'sss' ve 'zzz' deyin: titreşimin geldiği anı hissedin.",
+      "examples": ["zil", "zaman", "kuzu", "deniz", "yüz"],
+      "sentence": "Zeynep, zeytinyağlı zerzevatı zevkle, zahmetsizce hazırladı.",
+      "mistakes": "Kelime sonundaki 'z'yi ötümsüzleştirip 's'ye çevirmek: \"biz\" yerine \"bis\", \"yüz\" yerine \"yüs\".",
+      "drill": "za ze zı zi zo zö zu zü · az ez ız iz oz öz uz üz"
+    },
+    {
+      "id": "l", "symbol": "L l", "ipa": "l (ince) · ɫ (kalın)", "place": ["alveolar"], "manner": "Akıcı (yan sesi)", "voiced": true,
+      "how": "Dil ucu üst diş etine dayanır, hava dilin iki yanından akar. İnce ünlülerle 'ince l' (el, gel, dil); kalın ünlülerle dil kökü kalkar ve 'kalın l' oluşur (al, kol, bal). Bazı alıntı kelimelerde kalın ünlü olsa da 'l' incedir; bunu aldıkları eklerden anlarsınız: gol–golü, rol–rolü, alkol–alkolü, usul–usulü, meşgul–meşgulüm, lâle.",
+      "examples": ["el", "dil", "kol", "bal", "lâle"],
+      "sentence": "Lale ile Leyla, limonlu lokumları leğene leylak gibi dizdiler.",
+      "mistakes": "İnce/kalın 'l'yi karıştırmak; 'l'yi yutmak (\"geliyor\" yerine \"geeyor\", \"olmaz\" yerine \"omaz\").",
+      "drill": "la le lı li lo lö lu lü · al el ıl il ol öl ul ül"
+    },
+    {
+      "id": "r", "symbol": "R r", "ipa": "ɾ", "place": ["alveolar"], "manner": "Akıcı (çarpmalı)", "voiced": true,
+      "how": "Dil ucu üst diş etine tek ve hızlı bir vuruş yapar. Türkçe 'r' titrek (rrr) değildir. Kelime sonunda ve ünsüz öncesinde hafif bir hışırtı doğaldır, ancak abartılınca 'ş'ye benzer.",
+      "examples": ["renk", "araba", "bir", "kar", "yürümek"],
+      "sentence": "Rıza'nın rengârenk ressam fırçaları rüzgârda raflardan yere yuvarlandı.",
+      "mistakes": "'r'yi yutmak: \"bir şey\" → \"bi şey\", \"geliyor\" → \"geliyo\". Sondaki 'r'yi aşırı hışırtıyla 'ş'ye çevirmek: \"var\" → \"vaş\". 'r'yi gırtlaktan (Fransız r'si gibi) çıkarmak.",
+      "drill": "ra re rı ri ro rö ru rü · ar er ır ir or ör ur ür"
+    },
+    {
+      "id": "ç", "symbol": "Ç ç", "ipa": "tʃ", "place": ["postalveolar"], "manner": "Yarı patlamalı (t + ş)", "voiced": false, "pair": "c",
+      "how": "Dil ucu ve ön dil, diş etinin hemen arkasına dayanır; önce 't' gibi kapanır, sonra 'ş' gibi sürtünerek açılır. Dudaklar hafifçe öne gelir.",
+      "examples": ["çiçek", "çocuk", "üç", "kaçmak", "güçlü"],
+      "sentence": "Çalışkan Çiğdem, çarşıdan üç çuval çam fıstığı çekti.",
+      "mistakes": "Hızlı konuşmada 'ç'yi 'ş'ye çevirmek: \"üç tane\" → \"üş tane\", \"geçti\" → \"geşti\", \"açtı\" → \"aştı\".",
+      "drill": "ça çe çı çi ço çö çu çü · aç eç ıç iç oç öç uç üç"
+    },
+    {
+      "id": "c", "symbol": "C c", "ipa": "dʒ", "place": ["postalveolar"], "manner": "Yarı patlamalı (d + j)", "voiced": true, "pair": "ç",
+      "how": "'ç' ile aynı yerde oluşur, ses telleri titrer: önce 'd' gibi kapanır, sonra 'j' gibi açılır.",
+      "examples": ["cam", "ceket", "acı", "ağacı", "hacı"],
+      "sentence": "Cemile, cumartesi cevizli cezeryeyi cam cezveye koydu.",
+      "mistakes": "'c'yi patlatmadan 'j' gibi söylemek (\"ceket\" → \"jeket\"); kelime sonunda 'ç'ye çevirmek (alıntı kelimelerde).",
+      "drill": "ca ce cı ci co cö cu cü · ac ec ıc ic oc öc uc üc"
+    },
+    {
+      "id": "ş", "symbol": "Ş ş", "ipa": "ʃ", "place": ["postalveolar"], "manner": "Sürtünmeli", "voiced": false, "pair": "j",
+      "how": "Dil, 's'ye göre biraz daha geride, diş etinin arkasına yaklaşır; dudaklar hafifçe öne yuvarlanır. Hava geniş bir kanaldan hışırdayarak çıkar.",
+      "examples": ["şeker", "şişe", "kuş", "beş", "aşçı"],
+      "sentence": "Şoför Şaban, şişman şişeleri şaşırmadan şipşak şehre taşıdı.",
+      "mistakes": "'ş' ile 's'yi karıştırmak; dudakları yuvarlamadan söylemek (ses incelir ve 's'ye kayar).",
+      "drill": "şa şe şı şi şo şö şu şü · aş eş ış iş oş öş uş üş"
+    },
+    {
+      "id": "j", "symbol": "J j", "ipa": "ʒ", "place": ["postalveolar"], "manner": "Sürtünmeli", "voiced": true, "pair": "ş",
+      "how": "'ş' ile aynı yerde oluşur, ses telleri titrer. Türkçede çoğunlukla alıntı kelimelerde bulunur.",
+      "examples": ["jandarma", "jeton", "garaj", "plaj", "ruj"],
+      "sentence": "Jale, plajın yanındaki garajda jandarmaya jeton verdi.",
+      "mistakes": "Kelime sonundaki 'j'yi 'ş'ye çevirmek (\"garaj\" → \"garaş\"); 'j'yi 'c' gibi patlatmak (\"jeton\" → \"ceton\").",
+      "drill": "ja je jı ji jo jö ju jü · aj ej ıj ij oj öj uj üj"
+    },
+    {
+      "id": "y", "symbol": "Y y", "ipa": "j", "place": ["palatal"], "manner": "Kayan (yarı ünlü)", "voiced": true,
+      "how": "Dil ortası sert damağa yaklaşır ama değmez; ses 'i' konumundan bir sonraki ünlüye kayar.",
+      "examples": ["yol", "ayna", "koy", "iyi", "yaya"],
+      "sentence": "Yaşlı Yusuf, yaylada yeşil yaprakları yavaşça yıkadı.",
+      "mistakes": "'y'yi düşürmek: \"iyi\" → \"ii\", \"söyle\" → \"sööle\"; '-yor' ekini \"-yo\"ya kısaltmak.",
+      "drill": "ya ye yı yi yo yö yu yü · ay ey ıy iy oy öy uy üy"
+    },
+    {
+      "id": "k", "symbol": "K k", "ipa": "c (ince) · k (kalın)", "place": ["palatal", "velar"], "manner": "Patlamalı", "voiced": false, "pair": "g",
+      "how": "İnce ünlülerle (e, i, ö, ü) dil ortası sert damağa dayanır: 'ince k' (kedi, kimse, kül). Kalın ünlülerle (a, ı, o, u) dil kökü yumuşak damağa dayanır: 'kalın k' (kapı, kum, kol). Düzeltme işaretli alıntılarda â ile ince 'k' okunur: kâr, kâğıt, dükkân, mekân.",
+      "examples": ["kedi", "kapı", "ekmek", "kum", "kâğıt"],
+      "sentence": "Keçeci Kemal, kırk küçük kırmızı keçeyi kepenkli dükkânına koydu.",
+      "mistakes": "\"kâr\" (kazanç) ile \"kar\"ı (yağış) aynı söylemek; 'k'yi yutmak (\"yapacak\" → \"yapacaa\").",
+      "drill": "ka ke kı ki ko kö ku kü · ak ek ık ik ok ök uk ük"
+    },
+    {
+      "id": "g", "symbol": "G g", "ipa": "ɟ (ince) · g (kalın)", "place": ["palatal", "velar"], "manner": "Patlamalı", "voiced": true, "pair": "k",
+      "how": "'k' ile aynı yerlerde oluşur, ses telleri titrer: ince ünlülerle sert damakta (gece, gibi, gül), kalın ünlülerle yumuşak damakta (gaz, gol, gurur). Alıntılarda â ile ince: rüzgâr, gâvur.",
+      "examples": ["gece", "gibi", "gaz", "kargo", "rüzgâr"],
+      "sentence": "Gamze, gece gümüş gibi parlayan gölde gondolla gezdi.",
+      "mistakes": "'g'yi 'ğ' gibi yumuşatmak (\"kargo\" → \"karğo\"); 'program' gibi kelimelerde 'ğ' söylemek (\"proğram\").",
+      "drill": "ga ge gı gi go gö gu gü · ag eg ıg ig og ög ug üg"
+    },
+    {
+      "id": "ğ", "symbol": "Ğ ğ", "ipa": "ː (uzatma) · j / kayma", "place": ["velar"], "manner": "Uzatma / kayma (yumuşak g)", "voiced": true,
+      "how": "Kelime başında bulunmaz ve kendi başına belirgin bir ünsüz değildir. Kalın ünlüden sonra ve ünsüz öncesinde önceki ünlüyü uzatır: dağ [daː], ağlamak [aːlamak], yağmur [jaːmuɾ]. İnce ünlüler arasında 'y'ye yakın bir kayma yapar: değil [dejil], eğer [ejeɾ]. Kalın ünlüler arasında iki ünlüyü yumuşakça birbirine bağlar: ağaç [aːatʃ], soğuk [soːuk].",
+      "examples": ["dağ", "ağaç", "öğretmen", "değil", "soğuk"],
+      "sentence": "Dağdaki yağmur, ağaçların yapraklarından öğleye doğru sağanak gibi döküldü.",
+      "mistakes": "'ğ'yi gırtlaktan sürtünmeli bir ses gibi okumak (\"dağ\" → \"dağğ\"); hiç uzatmadan yutmak (\"dağ\" → \"da\").",
+      "drill": "ağa · eğe · ığı · iği · oğu · öğü · uğu · üğü · dağ · yağ"
+    },
+    {
+      "id": "h", "symbol": "H h", "ipa": "h", "place": ["glottal"], "manner": "Sürtünmeli", "voiced": false,
+      "how": "Ses telleri aralık durur, hava gırtlaktan hafif bir sürtünmeyle çıkar; ağız bir sonraki ünlünün şeklini önceden alır. Aynaya 'ha' diye üflediğinizde camın buğulanması gibi.",
+      "examples": ["hava", "kahve", "sabah", "mahalle", "Mehmet"],
+      "sentence": "Hamdi Hoca, her sabah mahallenin kahvehanesinde hamsi tava yer.",
+      "mistakes": "'h'yi düşürmek: \"kahve\" → \"kave\", \"Mehmet\" → \"Memet\", \"tahta\" → \"tata\", \"sabah\" → \"saba\".",
+      "drill": "ha he hı hi ho hö hu hü · ah eh ıh ih oh öh uh üh"
+    }
+  ]
+}

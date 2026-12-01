@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Diksiyon Atölyesi</title>
+<meta name="description" content="Türkçe ve İngilizce diksiyon alıştırma kitapları, ses kaydı, nefes antrenörü, ses haritası ve telaffuz kontrolü.">
+<meta name="theme-color" content="#1d2433">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/kitap" aria-label="Diksiyon Atölyesi ana sayfa">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#e9b44c"/><g fill="#1d2433"><rect x="6" y="13" width="3" height="6" rx="1.5"/><rect x="11" y="9" width="3" height="14" rx="1.5"/><rect x="16" y="6" width="3" height="20" rx="1.5"/><rect x="21" y="11" width="3" height="10" rx="1.5"/></g></svg>
+    <span>Diksiyon Atölyesi</span>
+  </a>
+  <div class="lang-switch" role="group" aria-label="Kitap dili">
+    <button data-lang="tr" aria-pressed="true">Türkçe</button>
+    <button data-lang="en" aria-pressed="false">English</button>
+  </div>
+  <nav class="tabs" aria-label="Bölümler"></nav>
+</header>
+<main id="view"><div class="loading">Yükleniyor…</div></main>
+<noscript><p style="padding:20px">Bu uygulama JavaScript gerektirir.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

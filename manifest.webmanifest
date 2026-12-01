@@ -1,0 +1,17 @@
+{
+  "name": "Diksiyon Atölyesi",
+  "short_name": "Diksiyon",
+  "description": "Türkçe ve İngilizce diksiyon alıştırmaları, ses kaydı ve telaffuz kontrolü",
+  "lang": "tr",
+  "start_url": "./#/kitap",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#1d2433",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
